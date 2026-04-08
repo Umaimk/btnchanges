@@ -1,0 +1,52 @@
+body { font-family: Arial; padding: 20px; max-width: 400px; }
+
+/* Button style */
+#actionBtn {
+    padding: 12px 24px;
+    border: 3px solid #007bff;
+    background: #e7f1ff;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+#actionBtn:hover {
+    background: #007bff;
+    color: white;
+}
+
+/* Status box */
+#status {
+    margin-top: 10px;
+    border: 3px solid #28a745;
+    padding: 10px;
+    min-height: 20px;
+    transition: border-color 0.2s ease;
+}
+
+/* Yellow flash animation */
+@keyframes yellowFlash {
+    0% { background-color: #ffc107; transform: scale(0.95); }
+    100% { background-color: #e7f1ff; transform: scale(1); }
+}
+
+.click-feedback {
+    animation: yellowFlash 0.3s ease forwards;
+}
+
+/* Disabled styles */
+.constrained {
+    border-color: #dc3545 !important;
+}
+
+.disabled-signifier {
+    background-color: #6f42c1 !important;
+    color: white;
+    opacity: 0.7;
+}
+
+button {
+    margin-right: 10px;
+    margin-top: 10px;
+}
